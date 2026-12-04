@@ -18,7 +18,7 @@ class Temperatures {
         if (this.unit === "C") {
             celsius = this.value;
         } else if (this.unit === "F") {
-            celsius = (this.value - 32) * (5 / 7);
+            celsius = (this.value - 32) * (5 / 9);
         } else {
             celsius = this.value - 273.15;
         }
