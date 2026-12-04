@@ -23,6 +23,10 @@ class Temperatures {
             celsius = this.value - 273.15;
         }
 
+        if (celsius <= -273.15) {
+            throw new RangeError(`Köbi, This ${celsius} °C  Tempreture is 2 Low. Not Posible... BUDDY!`)
+        }
+
         if (u === "C") {
             return celsius;
         } else if (u === "F") {
